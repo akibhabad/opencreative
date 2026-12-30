@@ -4,7 +4,7 @@
 
 A free skill for Claude Code, Cursor, Codex and other AI agents.
 
-[Read a full example](examples/travel-mug.md): four ads for a made-up travel mug brand, based on real sources.
+[Read a full example](examples/travel-mug.md): four ads for a made-up travel mug brand. The sources it links to are real.
 
 ## Install
 
