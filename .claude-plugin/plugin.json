@@ -1,0 +1,13 @@
+{
+  "name": "opencreative",
+  "description": "Free, open-source creative strategy skill for AI agents. Reads real buyer reviews and top posts, then writes four short video briefs you can film this week and a plan for testing them.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": {
+    "name": "Aki Bhabad (Volume)",
+    "url": "https://github.com/akibhabad"
+  },
+  "skills": [
+    "./skills/opencreative"
+  ]
+}

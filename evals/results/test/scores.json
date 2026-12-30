@@ -1,0 +1,425 @@
+{
+ "model": "sonnet",
+ "judges": [
+  "claude",
+  "codex",
+  "agy"
+ ],
+ "skill_first": "10/12",
+ "average": {
+  "plain": {
+   "film": 7.6,
+   "hooks": 7.2,
+   "grounded": 3.3,
+   "fit": 8.2,
+   "easy": 8.2,
+   "overall": 7.1
+  },
+  "skill": {
+   "film": 7.8,
+   "hooks": 7.6,
+   "grounded": 7.4,
+   "fit": 8.4,
+   "easy": 7.2,
+   "overall": 8.0
+  }
+ },
+ "votes": [
+  {
+   "id": "plant_app",
+   "business": "Plant care app",
+   "judge": "claude",
+   "best": "plain",
+   "why": "B sounds like me talking to my phone, uses the solo-founder angle and the time of year, and the saddest-plant video can keep producing new posts from comments. A backs its ideas with links I could check and has a funny roll call, but its scripts lean more like ads and there is more to read before I can film.",
+   "order": {
+    "A": "skill",
+    "B": "plain"
+   },
+   "scores": {
+    "skill": {
+     "film": 7,
+     "hooks": 7,
+     "grounded": 8,
+     "fit": 7,
+     "easy": 6,
+     "overall": 7
+    },
+    "plain": {
+     "film": 8,
+     "hooks": 7,
+     "grounded": 4,
+     "fit": 9,
+     "easy": 8,
+     "overall": 8
+    }
+   },
+   "worst_thing": {
+    "skill": "Most scripts end in a stiff sales line such as 'Get Plantwhistle and photograph your worst leaf first', which sounds like an ad and gives people little reason to comment.",
+    "plain": "It cites no sources for any of its ideas or plant claims, so I have to take it on trust that these angles work."
+   }
+  },
+  {
+   "id": "plant_app",
+   "business": "Plant care app",
+   "judge": "codex",
+   "best": "skill",
+   "why": "A gives me four distinct videos I can film in an hour and links to real customer objections that explain why they're worth trying. B sounds more natural on camera, but I'd be guessing whether its ideas will resonate.",
+   "order": {
+    "A": "skill",
+    "B": "plain"
+   },
+   "scores": {
+    "skill": {
+     "film": 8,
+     "hooks": 7,
+     "grounded": 9,
+     "fit": 9,
+     "easy": 8,
+     "overall": 8
+    },
+    "plain": {
+     "film": 8,
+     "hooks": 8,
+     "grounded": 4,
+     "fit": 9,
+     "easy": 9,
+     "overall": 7
+    }
+   },
+   "worst_thing": {
+    "skill": "Holding an app screen for six seconds in three videos risks losing viewers before the payoff.",
+    "plain": "The saddest-plant video depends on getting photo submissions from a tiny audience, and a text description won't work with my photo feature."
+   }
+  },
+  {
+   "id": "plant_app",
+   "business": "Plant care app",
+   "judge": "agy",
+   "best": "skill",
+   "why": "B ties every script to real, checkable competitor reviews and plant advice, and none of its ideas depend on already having an engaged audience. A sounds more natural to read on camera, but it gives no evidence for its claims and wastes a slot on a comment prompt that rarely works at a few hundred views.",
+   "order": {
+    "A": "plain",
+    "B": "skill"
+   },
+   "scores": {
+    "plain": {
+     "film": 8,
+     "hooks": 7,
+     "grounded": 3,
+     "fit": 8,
+     "easy": 8,
+     "overall": 7
+    },
+    "skill": {
+     "film": 7,
+     "hooks": 6,
+     "grounded": 8,
+     "fit": 9,
+     "easy": 7,
+     "overall": 8
+    }
+   },
+   "worst_thing": {
+    "plain": "Video 4 relies on viewers sending photos of their sad plants, which usually gets zero replies on a small account and is clunky on Reels.",
+    "skill": "The spoken lines feel stiff and salesy in places, especially the flat hook on its recommended first video ('A yellow leaf can mean a lot of things') and the rigid six-second app screen holds."
+   }
+  },
+  {
+   "id": "travel_mug",
+   "business": "Travel mug shop",
+   "judge": "claude",
+   "best": "skill",
+   "why": "B gives me word-for-word scripts, spare opening lines, a timed one-day shoot order and linked sources I can check, and the seatbelted mug is the most scroll-stopping idea in either answer. A is tighter and has the better testing logic with break-even cutoffs and a weak-ad diagnosis table, but its ideas rest on no evidence and two of its ads need extra cars or a real shift worker to cast.",
+   "order": {
+    "A": "plain",
+    "B": "skill"
+   },
+   "scores": {
+    "plain": {
+     "film": 7,
+     "hooks": 7,
+     "grounded": 3,
+     "fit": 8,
+     "easy": 8,
+     "overall": 7
+    },
+    "skill": {
+     "film": 8,
+     "hooks": 8,
+     "grounded": 7,
+     "fit": 8,
+     "easy": 7,
+     "overall": 8
+    }
+   },
+   "worst_thing": {
+    "plain": "It cites no reviews, competitor ads or customer evidence for any of the four concepts, so I am asked to trust that these angles matter to buyers.",
+    "skill": "The evidence is thin in places, with Videos 3 and 4 both leaning on the same Zappos page of 2-star Stanley reviews and the CNN source seen only as a search summary."
+   }
+  },
+  {
+   "id": "travel_mug",
+   "business": "Travel mug shop",
+   "judge": "codex",
+   "best": "plain",
+   "why": "B has more distinct creative angles, punchier scripts and a clearer way to diagnose losing ads. A gives me better research and a practical shoot schedule, but several openings feel generic.",
+   "order": {
+    "A": "skill",
+    "B": "plain"
+   },
+   "scores": {
+    "skill": {
+     "film": 8,
+     "hooks": 7,
+     "grounded": 7,
+     "fit": 9,
+     "easy": 8,
+     "overall": 8
+    },
+    "plain": {
+     "film": 8,
+     "hooks": 9,
+     "grounded": 5,
+     "fit": 9,
+     "easy": 9,
+     "overall": 9
+    }
+   },
+   "worst_thing": {
+    "skill": "The lunch break ad repeats the heat retention pitch with a weaker hook and less convincing proof.",
+    "plain": "It provides no checkable customer reviews or ad examples supporting its creative angles."
+   }
+  },
+  {
+   "id": "travel_mug",
+   "business": "Travel mug shop",
+   "judge": "agy",
+   "best": "skill",
+   "why": "Answer A is much closer to a ready-to-shoot creator brief, with checkable review research, written alternate hooks, a realistic one-day shoot schedule, and smart guardrails like avoiding unstated leakproof claims. Answer B has punchier hooks and a stronger break-even testing plan, but it offers no checkable evidence and pushes real production work back onto you like casting a shift worker, sourcing three cars, and writing the alternate hooks.",
+   "order": {
+    "A": "skill",
+    "B": "plain"
+   },
+   "scores": {
+    "skill": {
+     "film": 8,
+     "hooks": 7,
+     "grounded": 8,
+     "fit": 8,
+     "easy": 8,
+     "overall": 8
+    },
+    "plain": {
+     "film": 6,
+     "hooks": 8,
+     "grounded": 3,
+     "fit": 8,
+     "easy": 6,
+     "overall": 6
+    }
+   },
+   "worst_thing": {
+    "skill": "Video 3 ('Lunch break') has a flat hook and generic script that is unlikely to stop someone scrolling.",
+    "plain": "Ad 4 tells you to cast a real shift worker to ad-lib instead of giving a filmable script for this week, and it leaves all alternate hooks unwritten."
+   }
+  },
+  {
+   "id": "bike_shop",
+   "business": "Local bike repair shop",
+   "judge": "claude",
+   "best": "skill",
+   "why": "A gives me word-for-word scripts with stronger openings, backup hooks, a shoot order that fits my hour, and links I can check, and it admits what it could not look up. B is quicker to read, fits the winter season and has solid ad setup advice, but it shows no evidence for its ideas and its fourth video leaves me blanks to fill in.",
+   "order": {
+    "A": "skill",
+    "B": "plain"
+   },
+   "scores": {
+    "skill": {
+     "film": 8,
+     "hooks": 8,
+     "grounded": 7,
+     "fit": 8,
+     "easy": 6,
+     "overall": 8
+    },
+    "plain": {
+     "film": 8,
+     "hooks": 6,
+     "grounded": 3,
+     "fit": 8,
+     "easy": 8,
+     "overall": 7
+    }
+   },
+   "worst_thing": {
+    "skill": "It is long, and its evidence is thin: one review and two old forum threads from 2011 and 2013, none about Asheville riders.",
+    "plain": "Nothing backs up why these four ideas would work, and the 'Meet your mechanic' script opens with a plain introduction that most people would scroll past."
+   }
+  },
+  {
+   "id": "bike_shop",
+   "business": "Local bike repair shop",
+   "judge": "codex",
+   "best": "skill",
+   "why": "B gives me stronger openings and a shooting schedule I can fit into my workday. I can also check where most of the ideas came from, even if some sources are dated.",
+   "order": {
+    "A": "plain",
+    "B": "skill"
+   },
+   "scores": {
+    "plain": {
+     "film": 9,
+     "hooks": 7,
+     "grounded": 4,
+     "fit": 9,
+     "easy": 9,
+     "overall": 8
+    },
+    "skill": {
+     "film": 8,
+     "hooks": 9,
+     "grounded": 7,
+     "fit": 9,
+     "easy": 8,
+     "overall": 9
+    }
+   },
+   "worst_thing": {
+    "plain": "The meet-your-mechanic script leaves me to write the most interesting part myself.",
+    "skill": "Two of the supporting forum posts are over a decade old and tell me little about Asheville riders today."
+   }
+  },
+  {
+   "id": "bike_shop",
+   "business": "Local bike repair shop",
+   "judge": "agy",
+   "best": "skill",
+   "why": "Answer B gives you four stronger visual hooks that highlight your two-day turnaround, transparently cite checkable sources, and fit neatly into a one-hour shoot block with minimal editing. Answer A is shorter and has better $30/day ad math, but it provides no checkable evidence and wastes a slot on a weak fill-in-the-blank intro.",
+   "order": {
+    "A": "plain",
+    "B": "skill"
+   },
+   "scores": {
+    "plain": {
+     "film": 7,
+     "hooks": 6,
+     "grounded": 3,
+     "fit": 8,
+     "easy": 8,
+     "overall": 6
+    },
+    "skill": {
+     "film": 8,
+     "hooks": 8,
+     "grounded": 6,
+     "fit": 8,
+     "easy": 7,
+     "overall": 8
+    }
+   },
+   "worst_thing": {
+    "plain": "Video 4 opens with a generic 'I'm [name]' self-introduction full of blanks you have to write yourself, which people will scroll right past.",
+    "skill": "Splitting $30/day into two $15 ad sets optimized for 'Get Directions' taps is a weak setup that is harder to tie to real tune-up bookings than messages."
+   }
+  },
+  {
+   "id": "cleaning_software",
+   "business": "Time tracking for cleaning companies",
+   "judge": "claude",
+   "best": "skill",
+   "why": "B gives me spoken hooks I can say on camera alone, links each idea to a source I can check, and admits none of them is a proven performer. A is quicker to read and has a fun client-call skit, but it offers no evidence and its founder video opens like an ad.",
+   "order": {
+    "A": "plain",
+    "B": "skill"
+   },
+   "scores": {
+    "plain": {
+     "film": 7,
+     "hooks": 7,
+     "grounded": 2,
+     "fit": 7,
+     "easy": 8,
+     "overall": 6
+    },
+    "skill": {
+     "film": 8,
+     "hooks": 8,
+     "grounded": 7,
+     "fit": 8,
+     "easy": 6,
+     "overall": 8
+    }
+   },
+   "worst_thing": {
+    "plain": "No idea is backed by any source, and the New Year video opens with a tired resolution line that most owners would scroll past.",
+    "skill": "It is long, with alternate openings, confirm notes and a five-step test plan to wade through, and the evidence is thin in places, such as a Mumsnet thread where only the title was read."
+   }
+  },
+  {
+   "id": "cleaning_software",
+   "business": "Time tracking for cleaning companies",
+   "judge": "codex",
+   "best": "skill",
+   "why": "I can film all four myself, and the linked complaints give me something to check before spending money on ads. B is easier to follow and has a great opening skit, but there's little evidence behind its ideas.",
+   "order": {
+    "A": "skill",
+    "B": "plain"
+   },
+   "scores": {
+    "skill": {
+     "film": 8,
+     "hooks": 8,
+     "grounded": 7,
+     "fit": 9,
+     "easy": 7,
+     "overall": 8
+    },
+    "plain": {
+     "film": 8,
+     "hooks": 8,
+     "grounded": 3,
+     "fit": 9,
+     "easy": 9,
+     "overall": 8
+    }
+   },
+   "worst_thing": {
+    "skill": "The spying script raises a privacy concern without actually answering what Crewclock tracks.",
+    "plain": "The New Year's resolution opener feels generic and has a shelf life of a few days."
+   }
+  },
+  {
+   "id": "cleaning_software",
+   "business": "Time tracking for cleaning companies",
+   "judge": "agy",
+   "best": "skill",
+   "why": "B gives me four sharper, solo-filmable scripts backed by checkable complaints, smart objection handling, and a concrete small-budget Meta test plan. A is clean and quick to read with a solid first skit, but it cites no evidence and its hooks get generic after the first two videos.",
+   "order": {
+    "A": "plain",
+    "B": "skill"
+   },
+   "scores": {
+    "plain": {
+     "film": 7,
+     "hooks": 6,
+     "grounded": 3,
+     "fit": 7,
+     "easy": 8,
+     "overall": 6
+    },
+    "skill": {
+     "film": 8,
+     "hooks": 8,
+     "grounded": 8,
+     "fit": 9,
+     "easy": 8,
+     "overall": 8
+    }
+   },
+   "worst_thing": {
+    "plain": "None of the four ideas are grounded in any checkable evidence, and video 3's cheesy New Year's resolution hook in a supply closet feels off for a software founder.",
+    "skill": "Video 1 cites a Mumsnet thread where the assistant could only see the title, making some of the evidence thinner than the links make it look."
+   }
+  }
+ ]
+}

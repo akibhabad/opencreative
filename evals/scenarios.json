@@ -1,0 +1,108 @@
+{
+  "test": [
+    {
+      "id": "plant_app",
+      "business": "Plant care app",
+      "judge": "You are a solo app founder with no ad budget who films on a phone. Most of your videos get a few hundred views.",
+      "prompt": "I made Plantwhistle, a $4/mo iPhone app that tells you when to water each plant and what's wrong with it from a photo. No ad budget, just me and my phone. Give me 4 TikToks/Reels to film this week, with scripts."
+    },
+    {
+      "id": "travel_mug",
+      "business": "Travel mug shop",
+      "judge": "You run growth at a small drinkware brand spending about $250 a day on Meta. You brief creators every week and hate vague ideas.",
+      "prompt": "We sell Trailcrumb, a travel mug that keeps coffee hot for 8 hours and fits a car cup holder, $38. We spend about $250 a day on Meta and our ads have gone stale. Give me 4 new video ads to film this week, with scripts and how to test them."
+    },
+    {
+      "id": "bike_shop",
+      "business": "Local bike repair shop",
+      "judge": "You own a small bike repair shop. You are not a marketer, you have an hour a day, and you film on your phone.",
+      "prompt": "I own Pedal & Pine, a bike repair shop in Asheville. A full tune-up is $89 and takes two days. I can spend $30 a day on Facebook and Instagram ads. Give me 4 videos I can film at the shop this week, with scripts."
+    },
+    {
+      "id": "cleaning_software",
+      "business": "Time tracking for cleaning companies",
+      "judge": "You are the founder of a small software company for cleaning businesses. You post yourself and run a little Meta.",
+      "prompt": "I'm the founder of Crewclock, $29/mo software that shows small cleaning companies when each cleaner arrives and leaves a job. We run a little Meta and post on Instagram and TikTok. Give me 4 short videos to film this week, with scripts."
+    }
+  ],
+  "practice": [
+    {
+      "id": "fridge_app",
+      "business": "Recipe app",
+      "judge": "You are a solo app founder with no ad budget who films on a phone. Most of your videos get a few hundred views.",
+      "prompt": "I made Fridgewink, a $5/mo iPhone app that looks at a photo of your fridge and tells you what to cook tonight. No ad budget, just me and my phone. Give me 4 TikToks/Reels to film this week, with scripts."
+    },
+    {
+      "id": "lunchbox",
+      "business": "Kids' lunchbox shop",
+      "judge": "You run growth at a small kids' products brand spending about $150 a day on Meta. You brief creators every week and hate vague ideas.",
+      "prompt": "We sell Crumbcase, a leakproof kids' lunchbox, $42. We spend about $150 a day on Meta and our ads have gone stale. Give me 4 new video ads to film this week, with scripts and how to test them."
+    },
+    {
+      "id": "pottery_studio",
+      "business": "Local pottery studio",
+      "judge": "You own a small pottery studio. You are not a marketer, you have an hour a day, and you film on your phone.",
+      "prompt": "I own Wobble & Kiln, a pottery studio in Boise. Beginner classes are $55 for two hours. I can spend $20 a day on Instagram and Facebook ads. Give me 4 videos I can film at the studio this week, with scripts."
+    },
+    {
+      "id": "music_teacher_software",
+      "business": "Software for music teachers",
+      "judge": "You are the founder of a small software company for private music teachers. You post yourself and run a little Meta.",
+      "prompt": "I'm the founder of Lessonloft, $19/mo software that handles scheduling and payments for private music teachers, so they stop chasing parents for money. We run a little Meta and post on Instagram and TikTok. Give me 4 short videos to film this week, with scripts."
+    },
+    {
+      "id": "language_app",
+      "business": "Language app for adult children of immigrants",
+      "judge": "You are a solo app founder with no ad budget who films on a phone. Most of your videos get a few hundred views.",
+      "prompt": "I made Nanitalk, a $9/mo iPhone app that helps grown kids of immigrants learn to talk to their grandparents, in Spanish, Hindi or Tagalog. No ad budget, just me and my phone. Give me 4 TikToks/Reels to film this week, with scripts."
+    },
+    {
+      "id": "cold_brew",
+      "business": "Cold brew concentrate shop",
+      "judge": "You run growth at a small drinks brand spending about $200 a day on Meta. You brief creators every week and hate vague ideas.",
+      "prompt": "We sell Slowtide, a cold brew concentrate, $28 a bottle and one bottle makes 12 drinks. We spend about $200 a day on Meta and our ads have gone stale. Give me 4 new video ads to film this week, with scripts and how to test them."
+    },
+    {
+      "id": "dog_groomer",
+      "business": "Mobile dog groomer",
+      "judge": "You own a one-van local business. You are not a marketer, you have an hour a day, and you film on your phone.",
+      "prompt": "I run Mudroom Mobile, a one-van dog grooming business in Tucson. I come to your driveway, $95 a groom. I can spend $25 a day on Facebook and Instagram ads. Give me 4 videos I can film this week, with scripts."
+    },
+    {
+      "id": "salon_software",
+      "business": "No-show software for salons",
+      "judge": "You are the founder of a small software company for salons. You post yourself and run a little Meta.",
+      "prompt": "I'm the founder of Chairkeeper, $49/mo software that takes a card deposit when a salon client books, so no-shows stop costing them. We run a little Meta and post on Instagram and TikTok. Give me 4 short videos to film this week, with scripts."
+    },
+    {
+      "id": "sleep_tech",
+      "business": "Sleep-tech brand",
+      "judge": "You are Head of Growth at a brand selling a $2,200 temperature-controlled mattress topper with no monthly fee. You hate generic ad copy and care about openings, why people switch, and a clean test plan.",
+      "prompt": "I'm Head of Growth at a brand selling a $2,200 temperature-controlled mattress topper with no mandatory monthly subscription. Give me my paid social creative for Meta this week: hooks, concepts, scripts, and what to test."
+    },
+    {
+      "id": "supplement",
+      "business": "Men's supplement brand",
+      "judge": "You lead ad creative at a men's supplement brand. Scripts that make health claims or call out the viewer's body cause you trouble. You need lines real people can say without cringing.",
+      "prompt": "We sell a $79/mo men's daily vitality supplement. Our old creator videos are tired and we want to avoid ad rejections. Give me 4 Meta and TikTok ad concepts and scripts to shoot with creators this week."
+    },
+    {
+      "id": "crypto_exchange",
+      "business": "Crypto exchange",
+      "judge": "You run social at a large crypto exchange. Legal reads everything. You are tired of both cringe memes and boring announcements.",
+      "prompt": "I run social at a global crypto exchange. Our posts feel too corporate and the team keeps pitching cringe memes. Give me 4 X/TikTok/Reels concepts for this week that earn attention without risking the brand."
+    },
+    {
+      "id": "clinic_agency",
+      "business": "Agency for skin clinics",
+      "judge": "You are creative director at an agency for med-spas. You have no time to rewrite vague ideas, and need ads a clinic can film in an hour on a phone.",
+      "prompt": "I'm creative director at an agency for med-spas. Give me 4 local Meta ad briefs for a new client in Austin (wrinkle relaxers, laser, skin tightening) that can be filmed in 60 minutes on a phone."
+    },
+    {
+      "id": "golf_app",
+      "business": "Golf app",
+      "judge": "You are the founder of a small golf app. You have no ad budget, a phone and a driving range. Generic app promos get you 200 views.",
+      "prompt": "I'm the founder of a $15/mo AI golf caddy app. No ad budget, just me and a phone. Give me 4 repeatable TikTok/Reels formats with scripts to film this week."
+    }
+  ]
+}

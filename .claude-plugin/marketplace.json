@@ -1,0 +1,15 @@
+{
+  "name": "opencreative",
+  "description": "A free skill that reads real reviews and top posts, then writes four video ads you can film this week.",
+  "owner": {
+    "name": "Aki Bhabad",
+    "url": "https://github.com/akibhabad"
+  },
+  "plugins": [
+    {
+      "name": "opencreative",
+      "source": "./",
+      "description": "Four ad or short-form video briefs you can film this week, built from real reviews and top posts."
+    }
+  ]
+}
