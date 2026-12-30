@@ -4,9 +4,7 @@
 
 A free skill for Claude Code, Cursor, Codex and other AI agents.
 
-![One of the four ads it wrote for a made-up travel mug brand: the opening line, each shot, and the TikTok it was based on](examples/travel-mug.png)
-
-One of four ads from a real run, slightly trimmed. The brand is made up; the source is real. [Read the whole answer](examples/travel-mug.md).
+[Read a full example](examples/travel-mug.md): four ads for a made-up travel mug brand, based on real sources.
 
 ## Install
 
